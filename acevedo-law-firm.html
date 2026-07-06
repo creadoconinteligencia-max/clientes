@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>J. Manuel Acevedo, P.A. | Divorce, Criminal Defense &amp; Immigration Attorney — Sanford &amp; Orlando, FL</title>
+<meta name="description" content="Law Offices of J. Manuel Acevedo, P.A. — 25+ years serving Central Florida in family law, criminal defense, immigration, personal injury, estate planning and civil matters. Bilingual English/Spanish.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700;9..144,900&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    /* 60% dominant */
+    --cream:#F7F5F0;
+    --cream-white:#FFFFFF;
+    /* 30% secondary */
+    --stone:#8C8275;
+    --stone-dark:#4A443A;
+    --stone-deep:#3A352E;
+    --stone-tint: rgba(140,130,117,0.14);
+    /* 10% accent */
+    --wine:#6D213C;
+    --wine-dark:#551830;
+    --wine-tint: rgba(109,33,60,0.10);
+
+    --line: rgba(74,68,58,0.16);
+    --shadow: 0 10px 28px rgba(58,53,46,0.12);
+    --radius: 4px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--stone-deep);
+    font-family:'IBM Plex Sans', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3,h4{
+    font-family:'Fraunces', serif;
+    color:var(--stone-deep);
+    margin:0 0 0.5em 0;
+    line-height:1.15;
+    font-weight:700;
+  }
+
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1140px; margin:0 auto; padding:0 24px;}
+
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.72rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--wine);
+    font-weight:700;
+  }
+
+  /* language toggle logic */
+  [data-lang="en"] .i18n-es{display:none;}
+  [data-lang="es"] .i18n-en{display:none;}
+
+  :focus-visible{outline:3px solid var(--wine); outline-offset:2px;}
+
+  /* ============ HEADER ============ */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:var(--stone-dark);
+    border-bottom:3px solid var(--wine);
+  }
+  .nav-row{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px; max-width:1140px; margin:0 auto; gap:16px;
+  }
+  .brand{display:flex; flex-direction:column; color:var(--cream-white); gap:2px;}
+  .brand-name{
+    font-family:'Fraunces', serif; font-weight:700; font-size:1.15rem; color:var(--cream-white);
+    letter-spacing:0.01em;
+  }
+  .brand-sub{
+    font-family:'IBM Plex Mono', monospace; font-size:0.65rem; letter-spacing:0.10em;
+    color:var(--stone); text-transform:uppercase;
+  }
+
+  nav.links{display:flex; gap:28px; align-items:center;}
+  nav.links a{
+    color:#D9D4CB; font-size:0.92rem; font-weight:500;
+    border-bottom:2px solid transparent; padding-bottom:4px;
+    transition:border-color .15s ease, color .15s ease;
+    white-space:nowrap;
+  }
+  nav.links a:hover{border-color:var(--wine); color:var(--cream-white);}
+
+  .header-actions{display:flex; align-items:center; gap:14px;}
+
+  .lang-switch{
+    display:flex; border:1px solid var(--stone); border-radius:20px; overflow:hidden;
+    font-family:'IBM Plex Mono', monospace; font-size:0.72rem; font-weight:700;
+  }
+  .lang-switch button{
+    background:transparent; border:none; color:#D9D4CB;
+    padding:6px 12px; cursor:pointer; letter-spacing:0.04em;
+  }
+  .lang-switch button.active{background:var(--wine); color:var(--cream-white);}
+
+  .call-pill{
+    display:flex; align-items:center; gap:8px;
+    background:var(--wine); color:var(--cream-white);
+    padding:9px 16px; border-radius:20px;
+    font-weight:700; font-size:0.92rem;
+    box-shadow:var(--shadow);
+    transition:background .15s ease, transform .15s ease;
+  }
+  .call-pill:hover{background:var(--wine-dark); transform:translateY(-1px);}
+  .call-pill svg{width:16px; height:16px; flex:none;}
+
+  .burger{
+    display:none; background:none; border:none; color:var(--cream-white); cursor:pointer;
+    width:34px; height:34px; padding:0;
+  }
+
+  /* ============ HERO ============ */
+  .hero{
+    background:
+      radial-gradient(circle at 88% 8%, var(--wine-tint), transparent 45%),
+      var(--cream);
+    color:var(--stone-deep);
+    padding:76px 0 90px;
+    position:relative;
+    overflow:hidden;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.2fr 0.8fr; gap:56px; align-items:center;
+  }
+  .hero h1{
+    color:var(--stone-deep); font-size:clamp(2.1rem, 4vw, 3.1rem); margin-top:10px;
+  }
+  .hero h1 em{color:var(--wine); font-style:normal;}
+  .hero p.lead{
+    font-size:1.08rem; color:var(--stone-dark); max-width:520px; margin-top:16px;
+  }
+  .hero-ctas{display:flex; gap:14px; margin-top:32px; flex-wrap:wrap;}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:14px 26px; border-radius:4px; font-weight:700; font-size:0.98rem;
+    border:1px solid transparent; cursor:pointer; transition:transform .15s ease, background .15s ease;
+  }
+  .btn-primary{background:var(--wine); color:var(--cream-white);}
+  .btn-primary:hover{background:var(--wine-dark); transform:translateY(-1px);}
+  .btn-outline{border-color:var(--stone); color:var(--stone-dark);}
+  .btn-outline:hover{background:var(--stone-tint); transform:translateY(-1px);}
+
+  .hero-side{position:relative; display:flex; justify-content:center;}
+
+  .urgent-card{
+    background:var(--cream-white); border-radius:var(--radius); padding:30px 28px;
+    box-shadow:0 18px 40px rgba(58,53,46,0.16); width:100%; max-width:340px;
+    border-top:5px solid var(--wine); position:relative;
+  }
+  .urgent-card .tag{
+    font-family:'IBM Plex Mono', monospace; font-size:0.7rem; font-weight:700;
+    letter-spacing:0.08em; text-transform:uppercase; color:var(--wine);
+  }
+  .urgent-card h3{color:var(--stone-deep); font-size:1.35rem; margin-top:10px;}
+  .urgent-card p{color:var(--stone-dark); font-size:0.9rem; margin-top:8px;}
+  .urgent-card .btn{width:100%; justify-content:center; margin-top:18px;}
+
+  .justice-icon{position:absolute; opacity:0.14; top:-10px; right:-30px; width:220px; color:var(--stone);}
+
+  /* ============ TRUST BAR ============ */
+  .trust-bar{
+    background:var(--stone-dark); border-bottom:3px solid var(--wine);
+    padding:16px 0;
+  }
+  .trust-row{
+    display:flex; flex-wrap:wrap; gap:28px; justify-content:space-between; align-items:center;
+    font-family:'IBM Plex Mono', monospace; font-size:0.78rem; letter-spacing:0.03em;
+    color:#EDE9E1; text-transform:uppercase; font-weight:600;
+  }
+
+  /* ============ SECTION HEADERS ============ */
+  section{padding:74px 0;}
+  .section-head{max-width:680px; margin-bottom:44px;}
+  .section-head h2{font-size:clamp(1.6rem, 3vw, 2.2rem); margin-top:8px;}
+  .section-head p{color:var(--stone-dark); margin-top:12px; font-size:1.02rem;}
+
+  /* ============ PRACTICE AREAS — folder tabs ============ */
+  .practice-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:26px;
+  }
+  .folder{
+    background:var(--cream-white); border:1px solid var(--line); border-radius:var(--radius);
+    box-shadow:var(--shadow); position:relative; padding:30px 26px 26px;
+    transition:transform .18s ease, box-shadow .18s ease;
+  }
+  .folder:hover{transform:translateY(-4px); box-shadow:0 16px 34px rgba(58,53,46,0.18);}
+  .folder-tab{
+    position:absolute; top:-14px; left:26px;
+    background:var(--wine); color:var(--cream-white);
+    font-family:'IBM Plex Mono', monospace; font-size:0.66rem; font-weight:700;
+    letter-spacing:0.08em; text-transform:uppercase;
+    padding:6px 12px; border-radius:3px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.18);
+  }
+  .folder h3{font-size:1.18rem; margin-top:14px;}
+  .folder p{color:var(--stone-dark); font-size:0.94rem; margin-top:8px;}
+  .folder ul{margin:14px 0 0; padding-left:0; list-style:none; font-size:0.88rem; color:var(--stone-dark);}
+  .folder ul li{padding:4px 0 4px 16px; border-left:2px solid var(--stone-tint); position:relative;}
+
+  /* ============ WHY US ============ */
+  .why-wrap{display:grid; grid-template-columns:0.9fr 1.1fr; gap:56px; align-items:start;}
+  .why-list{display:flex; flex-direction:column; gap:26px; margin-top:8px;}
+  .why-item{display:flex; gap:18px;}
+  .why-num{
+    font-family:'IBM Plex Mono', monospace; color:var(--wine); font-weight:700;
+    font-size:0.8rem; padding-top:4px; flex:none; width:26px;
+  }
+  .why-item h4{font-size:1.05rem; margin-bottom:4px;}
+  .why-item p{margin:0; color:var(--stone-dark); font-size:0.94rem;}
+
+  .profile-card{
+    background:var(--stone-dark); color:#EDE9E1; border-radius:var(--radius);
+    padding:38px 34px; position:relative; overflow:hidden;
+  }
+  .profile-card::before{
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(circle at 90% 0%, var(--wine-tint), transparent 55%);
+  }
+  .profile-card .eyebrow{color:#D9A9B8;}
+  .profile-card h3{color:var(--cream-white); margin-top:10px; font-size:1.4rem;}
+  .profile-card p{color:#D9D4CB; font-size:0.96rem; margin-top:14px; position:relative; z-index:1;}
+  .profile-stats{display:flex; gap:30px; margin-top:26px; position:relative; z-index:1;}
+  .profile-stats div strong{display:block; font-family:'Fraunces', serif; font-size:1.7rem; color:#D9A9B8;}
+  .profile-stats div span{font-size:0.76rem; text-transform:uppercase; letter-spacing:0.06em; color:#B7AFA2;}
+
+  /* ============ TESTIMONIALS ============ */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
+  .testi-card{
+    background:var(--cream-white); border-left:4px solid var(--wine); padding:26px 24px;
+    border-radius:var(--radius); box-shadow:var(--shadow);
+  }
+  .testi-card p{font-size:0.95rem; color:var(--stone-dark); font-style:italic;}
+  .testi-card footer{margin-top:14px; font-family:'IBM Plex Mono', monospace; font-size:0.72rem; color:var(--stone-deep); text-transform:uppercase; letter-spacing:0.04em; font-weight:700;}
+  .testi-note{
+    grid-column:1/-1; font-size:0.82rem; color:var(--wine); font-family:'IBM Plex Mono', monospace;
+    text-align:center; margin-top:6px; font-weight:700;
+  }
+
+  /* ============ FAQ ============ */
+  .faq-item{border-top:1px solid var(--line); padding:20px 0;}
+  .faq-item:last-child{border-bottom:1px solid var(--line);}
+  .faq-q{
+    display:flex; justify-content:space-between; align-items:center; cursor:pointer;
+    font-weight:700; color:var(--stone-deep); font-size:1.02rem; gap:16px;
+  }
+  .faq-q .icon{flex:none; color:var(--wine); font-size:1.3rem; transition:transform .2s ease; font-weight:700;}
+  .faq-item.open .faq-q .icon{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .25s ease;}
+  .faq-a p{padding-top:12px; color:var(--stone-dark); font-size:0.94rem; max-width:760px;}
+
+  /* ============ CONTACT ============ */
+  .contact{background:var(--stone-dark); color:#EDE9E1;}
+  .contact-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px;}
+  .contact .eyebrow{color:#D9A9B8;}
+  .contact h2{color:var(--cream-white);}
+  .contact p.lead{color:#D9D4CB; margin-top:12px; max-width:480px;}
+
+  .contact-call-box{
+    background:var(--wine); border-radius:var(--radius); padding:30px 28px; margin-top:28px;
+    display:flex; flex-direction:column; gap:6px;
+    box-shadow:0 14px 30px rgba(109,33,60,0.35);
+  }
+  .contact-call-box .label{font-family:'IBM Plex Mono', monospace; font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase; color:rgba(255,255,255,0.8);}
+  .contact-call-box .number{
+    font-family:'Fraunces', serif; font-size:2.1rem; color:var(--cream-white); font-weight:700;
+    display:flex; align-items:center; gap:14px; margin-top:6px;
+  }
+  .contact-call-box .number svg{width:26px; height:26px;}
+  .contact-call-box .sub{font-size:0.86rem; color:rgba(255,255,255,0.85); margin-top:8px;}
+
+  .info-card{
+    background:rgba(140,130,117,0.10); border:1px solid rgba(140,130,117,0.35);
+    border-radius:var(--radius); padding:28px;
+  }
+  .info-row{display:flex; gap:14px; padding:14px 0; border-bottom:1px solid rgba(237,233,225,0.14);}
+  .info-row:last-child{border-bottom:none;}
+  .info-row svg{width:20px; height:20px; flex:none; color:#D9A9B8; margin-top:2px;}
+  .info-row div strong{display:block; font-size:0.92rem; color:var(--cream-white);}
+  .info-row div span{font-size:0.86rem; color:#D9D4CB;}
+
+  .seal-small{
+    width:96px; height:96px; border-radius:50%; border:2px double var(--wine);
+    display:flex; align-items:center; justify-content:center; margin-top:24px; transform:rotate(-6deg);
+    background:var(--wine-tint);
+  }
+  .seal-small span{
+    font-family:'IBM Plex Mono', monospace; font-size:0.56rem; text-align:center; color:#D9A9B8;
+    text-transform:uppercase; letter-spacing:0.06em; line-height:1.3; font-weight:700;
+  }
+
+  /* ============ FOOTER ============ */
+  footer{background:var(--stone-dark); color:#B7AFA2; padding:34px 0; border-top:3px solid var(--wine);}
+  .footer-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-size:0.8rem;}
+  .footer-row a{color:#D9D4CB; border-bottom:1px solid transparent;}
+  .footer-row a:hover{border-color:var(--wine);}
+  .disclaimer{
+    max-width:1140px; margin:0 auto; padding:0 24px; margin-top:20px;
+    font-size:0.74rem; color:#8C8275; line-height:1.6;
+  }
+
+  /* ============ MOBILE ============ */
+  @media (max-width: 900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-side{order:-1; margin-bottom:8px;}
+    .practice-grid{grid-template-columns:1fr 1fr;}
+    .why-wrap{grid-template-columns:1fr;}
+    .testi-grid{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+  }
+
+  @media (max-width: 700px){
+    nav.links, .lang-switch{display:none;}
+    .burger{display:inline-flex; align-items:center; justify-content:center;}
+    .call-pill span.full{display:none;}
+    .practice-grid{grid-template-columns:1fr;}
+    .trust-row{justify-content:flex-start; gap:16px;}
+    .hero{padding:52px 0 60px;}
+    section{padding:52px 0;}
+
+    header.menu-open nav.links{
+      display:flex; position:absolute; top:100%; left:0; right:0;
+      background:var(--stone-dark); flex-direction:column; padding:18px 24px; gap:16px;
+      border-bottom:3px solid var(--wine);
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{transition-duration:0.01ms !important; animation-duration:0.01ms !important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="nav-row">
+    <div class="brand">
+      <span class="brand-name">J. Manuel Acevedo, P.A.</span>
+      <span class="brand-sub"><span class="i18n-en">Attorney at Law · Sanford, FL</span><span class="i18n-es">Abogado · Sanford, FL</span></span>
+    </div>
+
+    <nav class="links">
+      <a href="#areas"><span class="i18n-en">Practice Areas</span><span class="i18n-es">Áreas de Práctica</span></a>
+      <a href="#abogado"><span class="i18n-en">Attorney Profile</span><span class="i18n-es">Perfil del Abogado</span></a>
+      <a href="#testimonios"><span class="i18n-en">Testimonials</span><span class="i18n-es">Testimonios</span></a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto"><span class="i18n-en">Contact</span><span class="i18n-es">Contacto</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switch" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" class="active" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
+
+      <a class="call-pill" href="tel:+14073234080" aria-label="Call 407-323-4080">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.67 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.31 1.85.54 2.81.67A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="full">407-323-4080</span>
+      </a>
+
+      <button class="burger" id="burger-btn" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><span class="i18n-en">Central Florida · Family, Criminal &amp; Immigration Law</span><span class="i18n-es">Centro de Florida · Derecho Familiar, Penal e Inmigración</span></div>
+      <h1>
+        <span class="i18n-en">25 years of straight answers, <em>when your case can't wait.</em></span>
+        <span class="i18n-es">25 años de respuestas claras, <em>cuando su caso no puede esperar.</em></span>
+      </h1>
+      <p class="lead">
+        <span class="i18n-en">Divorce, custody, criminal charges, or an immigration matter — you deserve to understand exactly where your case stands and what happens next. Attorney Acevedo has guided Central Florida families through it for over 25 years, in English and en español.</span>
+        <span class="i18n-es">Divorcio, custodia, cargos criminales o un asunto de inmigración — usted merece entender con claridad en qué punto está su caso y qué sigue. El abogado Acevedo ha guiado a familias del Centro de Florida por más de 25 años, en inglés y en español.</span>
+      </p>
+      <div class="hero-ctas">
+        <a href="tel:+14073234080" class="btn btn-primary">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.67 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.31 1.85.54 2.81.67A2 2 0 0 1 22 16.92z"/></svg>
+          <span class="i18n-en">Call 407-323-4080</span><span class="i18n-es">Llame al 407-323-4080</span>
+        </a>
+        <a href="#areas" class="btn btn-outline">
+          <span class="i18n-en">See Practice Areas</span><span class="i18n-es">Ver Áreas de Práctica</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-side">
+      <svg class="justice-icon" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M50 10v70M20 30h60M30 30l-14 26h28L30 30zM70 30l-14 26h28L70 30zM35 90h30"/>
+        <circle cx="50" cy="8" r="3" fill="currentColor" stroke="none"/>
+      </svg>
+      <div class="urgent-card">
+        <span class="tag"><span class="i18n-en">Free up your next step</span><span class="i18n-es">Dé el siguiente paso</span></span>
+        <h3><span class="i18n-en">Talk to the office today</span><span class="i18n-es">Hable con la oficina hoy</span></h3>
+        <p><span class="i18n-en">One confidential hour to understand your options — scheduled the same day when possible.</span><span class="i18n-es">Una hora confidencial para entender sus opciones — programada el mismo día, cuando es posible.</span></p>
+        <a href="tel:+14073234080" class="btn btn-primary">
+          <span class="i18n-en">Call 407-323-4080</span><span class="i18n-es">Llame al 407-323-4080</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST BAR ============ -->
+<div class="trust-bar">
+  <div class="wrap trust-row">
+    <span>⚖ <span class="i18n-en">Florida Bar Member</span><span class="i18n-es">Miembro del Colegio de Abogados de Florida</span></span>
+    <span>🗣 <span class="i18n-en">Se habla español</span><span class="i18n-es">Se habla español</span></span>
+    <span>📍 <span class="i18n-en">Sanford · Orlando · Seminole, Orange, Volusia &amp; Lake Counties</span><span class="i18n-es">Sanford · Orlando · Condados Seminole, Orange, Volusia y Lake</span></span>
+    <span>📅 <span class="i18n-en">Same-day consultations when possible</span><span class="i18n-es">Consultas el mismo día, cuando es posible</span></span>
+  </div>
+</div>
+
+<!-- ============ PRACTICE AREAS ============ -->
+<section id="areas">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="i18n-en">What we handle</span><span class="i18n-es">Lo que manejamos</span></div>
+      <h2><span class="i18n-en">Every area intersects with your life — we treat it that way.</span><span class="i18n-es">Cada área toca su vida — así la tratamos.</span></h2>
+      <p><span class="i18n-en">Legal problems rarely arrive alone. A divorce can raise immigration questions; a criminal charge can affect custody. Attorney Acevedo handles these matters together, not in isolation.</span><span class="i18n-es">Los problemas legales rara vez llegan solos. Un divorcio puede generar preguntas de inmigración; un cargo criminal puede afectar la custodia. El abogado Acevedo maneja estos asuntos en conjunto, no de forma aislada.</span></p>
+    </div>
+
+    <div class="practice-grid">
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Family Law</span><span class="folder-tab i18n-es">Familia</span>
+        <h3><span class="i18n-en">Divorce &amp; Family Law</span><span class="i18n-es">Divorcio y Derecho Familiar</span></h3>
+        <p><span class="i18n-en">Guidance through the decisions that affect your children and your future.</span><span class="i18n-es">Orientación en las decisiones que afectan a sus hijos y su futuro.</span></p>
+        <ul>
+          <li><span class="i18n-en">Custody &amp; child support</span><span class="i18n-es">Custodia y manutención</span></li>
+          <li><span class="i18n-en">Alimony &amp; paternity</span><span class="i18n-es">Pensión alimenticia y paternidad</span></li>
+          <li><span class="i18n-en">Adoption &amp; CPS/DCF cases</span><span class="i18n-es">Adopción y casos de CPS/DCF</span></li>
+        </ul>
+      </div>
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Criminal</span><span class="folder-tab i18n-es">Penal</span>
+        <h3><span class="i18n-en">Criminal Defense &amp; Juvenile</span><span class="i18n-es">Defensa Criminal y Juvenil</span></h3>
+        <p><span class="i18n-en">Your record and your liberty are worth a strong defense.</span><span class="i18n-es">Su historial y su libertad merecen una defensa firme.</span></p>
+        <ul>
+          <li><span class="i18n-en">Misdemeanors &amp; felonies</span><span class="i18n-es">Delitos menores y graves</span></li>
+          <li><span class="i18n-en">Traffic tickets</span><span class="i18n-es">Multas de tránsito</span></li>
+          <li><span class="i18n-en">State &amp; federal appeals</span><span class="i18n-es">Apelaciones estatales y federales</span></li>
+        </ul>
+      </div>
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Immigration</span><span class="folder-tab i18n-es">Inmigración</span>
+        <h3><span class="i18n-en">Immigration &amp; Deportation Defense</span><span class="i18n-es">Inmigración y Defensa de Deportación</span></h3>
+        <p><span class="i18n-en">Your case affects your family now and for years to come.</span><span class="i18n-es">Su caso afecta a su familia hoy y por muchos años.</span></p>
+        <ul>
+          <li><span class="i18n-en">Deportation &amp; removal defense</span><span class="i18n-es">Defensa de deportación</span></li>
+          <li><span class="i18n-en">Family-based petitions</span><span class="i18n-es">Peticiones familiares</span></li>
+        </ul>
+      </div>
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Injury</span><span class="folder-tab i18n-es">Lesiones</span>
+        <h3><span class="i18n-en">Personal Injury</span><span class="i18n-es">Lesiones Personales</span></h3>
+        <p><span class="i18n-en">Support after an accident wasn't your fault.</span><span class="i18n-es">Apoyo después de un accidente que no fue su culpa.</span></p>
+        <ul>
+          <li><span class="i18n-en">Auto accidents</span><span class="i18n-es">Accidentes de auto</span></li>
+          <li><span class="i18n-en">Slip &amp; fall, disability</span><span class="i18n-es">Caídas y discapacidad</span></li>
+        </ul>
+      </div>
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Estate</span><span class="folder-tab i18n-es">Patrimonio</span>
+        <h3><span class="i18n-en">Estate Planning</span><span class="i18n-es">Planificación Patrimonial</span></h3>
+        <p><span class="i18n-en">Protecting what you've built, for the people you love.</span><span class="i18n-es">Proteger lo que ha construido, para las personas que ama.</span></p>
+        <ul>
+          <li><span class="i18n-en">Wills &amp; trusts</span><span class="i18n-es">Testamentos y fideicomisos</span></li>
+          <li><span class="i18n-en">Probate &amp; guardianship</span><span class="i18n-es">Sucesiones y tutela</span></li>
+        </ul>
+      </div>
+
+      <div class="folder">
+        <span class="folder-tab i18n-en">Civil / Business</span><span class="folder-tab i18n-es">Civil / Negocios</span>
+        <h3><span class="i18n-en">Civil &amp; Business Matters</span><span class="i18n-es">Asuntos Civiles y Empresariales</span></h3>
+        <p><span class="i18n-en">From real estate to small business, handled with the same care.</span><span class="i18n-es">De bienes raíces a pequeños negocios, con el mismo cuidado.</span></p>
+        <ul>
+          <li><span class="i18n-en">Foreclosure, bankruptcy, eviction</span><span class="i18n-es">Ejecución hipotecaria, bancarrota, desalojo</span></li>
+          <li><span class="i18n-en">Business &amp; employment matters</span><span class="i18n-es">Asuntos de negocios y empleo</span></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY US / ATTORNEY PROFILE ============ -->
+<section id="abogado" style="background:var(--cream-white);">
+  <div class="wrap why-wrap">
+    <div>
+      <div class="eyebrow"><span class="i18n-en">Why call this office</span><span class="i18n-es">Por qué llamar a este bufete</span></div>
+      <h2><span class="i18n-en">What you get in the first hour</span><span class="i18n-es">Lo que obtiene en la primera hora</span></h2>
+
+      <div class="why-list">
+        <div class="why-item">
+          <span class="why-num">01</span>
+          <div>
+            <h4><span class="i18n-en">A full hour, not a rushed call</span><span class="i18n-es">Una hora completa, no una llamada apresurada</span></h4>
+            <p><span class="i18n-en">Consultations are a full hour, long enough to go over every concern in detail.</span><span class="i18n-es">Las consultas duran una hora completa, suficiente para revisar cada inquietud a fondo.</span></p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-num">02</span>
+          <div>
+            <h4><span class="i18n-en">A concrete plan, not vague reassurance</span><span class="i18n-es">Un plan concreto, no promesas vagas</span></h4>
+            <p><span class="i18n-en">You'll leave with a clear course of action based on the specifics of your situation.</span><span class="i18n-es">Saldrá con un curso de acción claro basado en los detalles de su situación.</span></p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-num">03</span>
+          <div>
+            <h4><span class="i18n-en">Same-day scheduling, when possible</span><span class="i18n-es">Cita el mismo día, cuando es posible</span></h4>
+            <p><span class="i18n-en">Legal problems don't wait, so we try to see you the day you call.</span><span class="i18n-es">Los problemas legales no esperan, así que intentamos atenderle el mismo día que llama.</span></p>
+          </div>
+        </div>
+        <div class="why-item">
+          <span class="why-num">04</span>
+          <div>
+            <h4><span class="i18n-en">Fully bilingual, start to finish</span><span class="i18n-es">Completamente bilingüe, de principio a fin</span></h4>
+            <p><span class="i18n-en">Every step of your case can be handled in English or en español.</span><span class="i18n-es">Cada paso de su caso puede manejarse en inglés o en español.</span></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile-card">
+      <div class="eyebrow">Attorney Profile</div>
+      <h3>J. Manuel Acevedo, Esq.</h3>
+      <p>
+        <span class="i18n-en">A member of the Florida Bar based in Sanford, Florida, Attorney Acevedo has spent over 25 years helping people through family, criminal, and immigration matters — along with the personal injury, estate planning, and civil issues that so often intersect with them.</span>
+        <span class="i18n-es">Miembro del Colegio de Abogados de la Florida con oficina en Sanford, el abogado Acevedo lleva más de 25 años ayudando a personas en asuntos de familia, penal e inmigración — además de lesiones personales, planificación patrimonial y asuntos civiles que frecuentemente se entrelazan.</span>
+      </p>
+      <div class="profile-stats">
+        <div><strong>25+</strong><span class="i18n-en">Years practicing</span><span class="i18n-es">Años de práctica</span></div>
+        <div><strong>4</strong><span class="i18n-en">Counties served</span><span class="i18n-es">Condados atendidos</span></div>
+        <div><strong>2</strong><span class="i18n-en">Languages, one office</span><span class="i18n-es">Idiomas, una oficina</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section id="testimonios">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow"><span class="i18n-en">Client experiences</span><span class="i18n-es">Experiencias de clientes</span></div>
+      <h2><span class="i18n-en">In their own words</span><span class="i18n-es">En sus propias palabras</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <p><span class="i18n-en">"Placeholder — replace with a real client quote before launch."</span><span class="i18n-es">"Marcador de posición — reemplazar con una cita real de un cliente antes de publicar."</span></p>
+        <footer><span class="i18n-en">Client, Family Law</span><span class="i18n-es">Cliente, Derecho Familiar</span></footer>
+      </div>
+      <div class="testi-card">
+        <p><span class="i18n-en">"Placeholder — replace with a real client quote before launch."</span><span class="i18n-es">"Marcador de posición — reemplazar con una cita real de un cliente antes de publicar."</span></p>
+        <footer><span class="i18n-en">Client, Immigration</span><span class="i18n-es">Cliente, Inmigración</span></footer>
+      </div>
+      <div class="testi-card">
+        <p><span class="i18n-en">"Placeholder — replace with a real client quote before launch."</span><span class="i18n-es">"Marcador de posición — reemplazar con una cita real de un cliente antes de publicar."</span></p>
+        <footer><span class="i18n-en">Client, Criminal Defense</span><span class="i18n-es">Cliente, Defensa Criminal</span></footer>
+      </div>
+      <div class="testi-note"><span class="i18n-en">⚠ Swap these for real, permission-granted reviews (e.g. from Google) before this site goes live.</span><span class="i18n-es">⚠ Reemplace estos por reseñas reales y autorizadas (por ejemplo, de Google) antes de publicar el sitio.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq" style="background:var(--cream-white);">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">FAQ</div>
+      <h2><span class="i18n-en">Common questions before you call</span><span class="i18n-es">Preguntas frecuentes antes de llamar</span></h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <div class="faq-q"><span><span class="i18n-en">Do you handle cases outside of Sanford?</span><span class="i18n-es">¿Atienden casos fuera de Sanford?</span></span><span class="icon">+</span></div>
+        <div class="faq-a"><p><span class="i18n-en">Yes. The office primarily serves Seminole, Volusia, Orange, and Lake counties — including Orlando, Altamonte Springs, Winter Park, Apopka, Deltona, and Daytona.</span><span class="i18n-es">Sí. La oficina atiende principalmente los condados Seminole, Volusia, Orange y Lake — incluyendo Orlando, Altamonte Springs, Winter Park, Apopka, Deltona y Daytona.</span></p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span><span class="i18n-en">Is the consultation confidential?</span><span class="i18n-es">¿La consulta es confidencial?</span></span><span class="icon">+</span></div>
+        <div class="faq-a"><p><span class="i18n-en">Yes. Consultations are one full hour and confidential, giving enough time to review every part of your situation.</span><span class="i18n-es">Sí. Las consultas duran una hora completa y son confidenciales, con tiempo suficiente para revisar cada parte de su situación.</span></p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span><span class="i18n-en">Can I get an appointment the same day?</span><span class="i18n-es">¿Puedo obtener una cita el mismo día?</span></span><span class="icon">+</span></div>
+        <div class="faq-a"><p><span class="i18n-en">Often, yes. The office tries to schedule your consultation for the same day you call whenever possible.</span><span class="i18n-es">A menudo, sí. La oficina intenta programar su consulta para el mismo día en que llama, cuando es posible.</span></p></div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q"><span><span class="i18n-en">Do you handle more than one legal issue at once?</span><span class="i18n-es">¿Manejan más de un asunto legal a la vez?</span></span><span class="icon">+</span></div>
+        <div class="faq-a"><p><span class="i18n-en">Yes — different areas of law frequently intersect (for example, a criminal charge affecting an immigration case), and the office is set up to handle related matters together.</span><span class="i18n-es">Sí — distintas áreas del derecho frecuentemente se entrelazan (por ejemplo, un cargo penal que afecta un caso de inmigración), y la oficina está preparada para manejar asuntos relacionados en conjunto.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contacto" class="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow"><span class="i18n-en">Talk to the office today</span><span class="i18n-es">Hable con la oficina hoy</span></div>
+      <h2><span class="i18n-en">Don't face this alone.</span><span class="i18n-es">No enfrente esto solo.</span></h2>
+      <p class="lead"><span class="i18n-en">Call to schedule your confidential, one-hour consultation and get a clear picture of where your case stands.</span><span class="i18n-es">Llame para programar su consulta confidencial de una hora y obtenga una idea clara de en qué punto está su caso.</span></p>
+
+      <div class="contact-call-box">
+        <span class="label"><span class="i18n-en">Call now</span><span class="i18n-es">Llame ahora</span></span>
+        <a class="number" href="tel:+14073234080">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.67 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.31 1.85.54 2.81.67A2 2 0 0 1 22 16.92z"/></svg>
+          407-323-4080
+        </a>
+        <span class="sub"><span class="i18n-en">Tap to call directly from your phone</span><span class="i18n-es">Toque para llamar directamente desde su teléfono</span></span>
+      </div>
+    </div>
+
+    <div>
+      <div class="info-card">
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 12-9 12s-9-5-9-12a9 9 0 1 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <strong><span class="i18n-en">Office Address</span><span class="i18n-es">Dirección de la Oficina</span></strong>
+            <span>116 North Park Avenue, Sanford, FL 32771</span>
+          </div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div>
+            <strong><span class="i18n-en">Office Hours</span><span class="i18n-es">Horario de Oficina</span></strong>
+            <span><span class="i18n-en">Monday–Friday, by appointment</span><span class="i18n-es">Lunes a viernes, con cita previa</span></span>
+          </div>
+        </div>
+        <div class="info-row">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M4 6l8 6 8-6"/></svg>
+          <div>
+            <strong><span class="i18n-en">Serving</span><span class="i18n-es">Área de Servicio</span></strong>
+            <span><span class="i18n-en">Sanford, Orlando &amp; all of Seminole, Orange, Volusia &amp; Lake Counties</span><span class="i18n-es">Sanford, Orlando y todo Seminole, Orange, Volusia y Lake</span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="seal-small">
+        <span><span class="i18n-en">Se Habla<br>Español</span><span class="i18n-es">Se Habla<br>Español</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> Law Offices of J. Manuel Acevedo, P.A.</span>
+    <div style="display:flex; gap:20px;">
+      <a href="tel:+14073234080">407-323-4080</a>
+      <a href="#areas"><span class="i18n-en">Practice Areas</span><span class="i18n-es">Áreas de Práctica</span></a>
+      <a href="#contacto"><span class="i18n-en">Contact</span><span class="i18n-es">Contacto</span></a>
+      <a href="#"><span class="i18n-en">Disclaimer</span><span class="i18n-es">Aviso Legal</span></a>
+    </div>
+  </div>
+  <p class="disclaimer">
+    <span class="i18n-en">Attorney Advertising. Whether you are looking for a family law attorney, a criminal defense attorney, an immigration attorney, or any other type of attorney, the hiring of a lawyer is an important decision that should not be based solely upon advertisements. Before you decide, ask us to send you free written information about our qualifications and experience.</span>
+    <span class="i18n-es">Publicidad de Abogado. Ya sea que busque un abogado de derecho familiar, defensa criminal, inmigración, o cualquier otro tipo de abogado, la contratación de un abogado es una decisión importante que no debe basarse únicamente en publicidad. Antes de decidir, pídanos que le enviemos información escrita gratuita sobre nuestras calificaciones y experiencia.</span>
+  </p>
+</footer>
+
+<script>
+  // Language toggle
+  const langButtons = document.querySelectorAll('[data-set-lang]');
+  langButtons.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btn.getAttribute('data-set-lang');
+      document.documentElement.setAttribute('lang', lang);
+      document.body.setAttribute('data-lang', lang);
+      langButtons.forEach(b => {
+        b.classList.toggle('active', b === btn);
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Mobile menu
+  const burger = document.getElementById('burger-btn');
+  const header = document.getElementById('site-header');
+  burger.addEventListener('click', () => {
+    const isOpen = header.classList.toggle('menu-open');
+    burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-item').forEach(item => {
+    const q = item.querySelector('.faq-q');
+    const a = item.querySelector('.faq-a');
+    const setState = (open) => {
+      item.classList.toggle('open', open);
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    };
+    setState(item.classList.contains('open'));
+    q.addEventListener('click', () => setState(!item.classList.contains('open')));
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
